@@ -13,9 +13,9 @@ For instance, if using jQuery, your HTML head may look like this.
 
     <head>
         <script src="path/to/js/cafe-lounge-js/cafe-lounge.js"></script>
-        <script src="https://code.jquery.com/jquery-3.1.1.min.js" integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8=" crossorigin="anonymous"></script> // jQuery
+        <script src="https://code.jquery.com/jquery-3.1.1.min.js" integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8=" crossorigin="anonymous"></script>
         <script src="path/to/js/live-diamond-grid.min.js"></script> 
-        <script src="path/to/js/js-main.js"></script> // Your file that calls LiveDiamondGrid();
+        <script src="path/to/js/my-main-js.js"></script>
     </head>
 
 ## License
