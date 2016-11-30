@@ -76,26 +76,26 @@ Live Diamond Grid offers a range of options to customize each and every grid you
             'log'                : false
         });
 
-- **'abscissa'**
+**'abscissa'**
 Type: `Integer` Unit: `Degrees` Default: `45`
 
-- **'data-diamond-group'**
+**'data-diamond-group'**
 Type: `String` Default: `''`
 
-- **'width'**
+**'width'**
 Type: `Integer` Unit: `Pixels` Default: `200`
 
-- **'height'**
+**'height'**
 Type: `Integer` Unit: `Pixels` Default: `0`
 
-- **'condensed'**
+**'condensed'**
 Type: `Boolean` Default: `true`
 
-- **'first-row-odd'**
+**'first-row-odd'**
 Type: `Boolean` Default: `false`
 
-- **'gap'**
+**'gap'**
 Type: `Integer` Unit: `Pixels` Default: `5`
 
-- **'log'**
+**'log'**
 Type: `Boolean` Default: `false`
