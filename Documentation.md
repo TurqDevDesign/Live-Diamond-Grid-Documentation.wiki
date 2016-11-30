@@ -76,18 +76,18 @@ Live Diamond Grid offers a range of options to customize each and every grid you
             'log'                : false
         });
 
--**'abscissa'**
+- **'abscissa'**
 
--**'data-diamond-group'**
+- **'data-diamond-group'**
 
--**'width'**
+- **'width'**
 
--**'height'**
+- **'height'**
 
--**'condensed'**
+- **'condensed'**
 
--**'first-row-odd'**
+- **'first-row-odd'**
 
--**'gap'**
+- **'gap'**
 
--**'log'**
+- **'log'**
