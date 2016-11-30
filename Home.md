@@ -2,6 +2,8 @@ Welcome to the Live Diamond Grid Documentation!
 
 ## Installation
 
+[Skip to TL;DR](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki#tldr)
+
 Live Diamond Grid is part of the Café coding series, as such it uses [CaféLoungeJS](https://github.com/TurqDevDesign/CafeLoungeJS) as a backend. A minified copy of the backend will be located in the js folder of your copy of Live Diamond Grid. If the file is ever lost, or you find that you have an out-of-date version, you can [download the latest version](https://github.com/TurqDevDesign/CafeLoungeJS/archive/master.zip) and un-zip the file to the appropriate folder.
 
 > **Note:** *At the time of this writing, CaféLoungeJS is usable but incomplete. It is open source, and you're 
