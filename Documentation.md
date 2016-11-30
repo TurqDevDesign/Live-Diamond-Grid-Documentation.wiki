@@ -87,26 +87,46 @@ Type: `Integer` Unit: `Degrees` Default: `45`
 
 Type: `String` Default: `''`
 
+> HTML data identifier of group items. This will correspond to the `data-diamond-group` attribute
+> set on your HTML elements.
+
 **'width'**
 
 Type: `Integer` Unit: `Pixels` Default: `200`
+
+> Width of single diamond. If set to 0, then width will be determined by the abscissa and height,
+> if the height is greater than 0.
 
 **'height'**
 
 Type: `Integer` Unit: `Pixels` Default: `0`
 
+
+> Height of single diamond. If set to 0, then height will be determined by the abscissa and width,
+> if the width is greater than 0.
+
 **'condensed'**
 
 Type: `Boolean` Default: `true`
+
+> Whether to apply styles to pack tiles tightly or leave them in a normal 'box' flow.
 
 **'first-row-odd'**
 
 Type: `Boolean` Default: `false`
 
+> If tiles wrap across multiple lines, leave an odd number of tiles in the first row, 
+> even otherwise. Only applicable if condensed = true
+
 **'gap'**
 
 Type: `Integer` Unit: `Pixels` Default: `5`
 
+> Spacing between tiles
+
 **'log'**
 
 Type: `Boolean` Default: `false`
+
+> Set to true to console.log the LiveDiamondGrid object at the end of execution. It's 
+> not necessary, but who am I to judge you.
