@@ -6,7 +6,7 @@ Jump To:
 
 [The Javascript](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation#the-javascript)
 
-[Using cafe.serve()]()
+[Using cafe.serve()](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation#cafeserve)
 
 [Javascript Options]()
 
