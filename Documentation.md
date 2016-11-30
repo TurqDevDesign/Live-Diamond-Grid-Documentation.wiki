@@ -80,6 +80,9 @@ Live Diamond Grid offers a range of options to customize each and every grid you
 
 Type: `Integer` Unit: `Degrees` Default: `45`
 
+> Angle of skew, 1-89 (Only applicable if width or height is 0). Note that this angle
+> is applied before rotation.
+
 **'data-diamond-group'**
 
 Type: `String` Default: `''`
