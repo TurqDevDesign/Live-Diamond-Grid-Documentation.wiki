@@ -16,6 +16,7 @@ Otherwise, if you're not already using a library with a document ready function,
 
 #### cafe.serve()
 The `cafe.serve()` function is just as easy as the document ready function in any of your favorite libraries. In your file of choice (That is any file linked after `<script src="path/to/js/cafe-lounge-js/cafe-lounge.js"></script>`), simply use the code below:
+
     cafe.serve(
         function(){
             
@@ -23,6 +24,7 @@ The `cafe.serve()` function is just as easy as the document ready function in an
 
         }
     );
+
 It's that simple.
 
 ### The CSS
