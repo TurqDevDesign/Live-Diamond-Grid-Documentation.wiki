@@ -39,5 +39,6 @@ If using the recommended, built-in `cafe.serve()` function, load your files as f
         <script src="path/to/js/my-main-js.js"></script>
     </head>
 
-
 ## License
+
+Your usage license is determined via CodeCanyon, based on the license you paid for. **[CodeCanyon Licenses](https://codecanyon.net/licenses)**
