@@ -29,7 +29,7 @@ Each file should be in the appropriate directory so your HTML can communicate wi
 > on how to use the `cafe.serve()` function are detailed on the [documentation](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation) page.*
 
 ###TL;DR
-If already using a document ready function, load `cafe-lounge.min.js` then `your file/library housing the document ready function`, then `live-diamond-grid.min.js`, and lastly `your LDG instantiation file`.
+If already using a document ready function, and you plan to instantiate `LiveDiamondGrid()` within that function, load `cafe-lounge.min.js` then `your file/library housing the document ready function`, then `live-diamond-grid.min.js`, and lastly `your LDG instantiation file`.
 
 If using the recommended, built-in `cafe.serve()` function, load your files as follows:
 
