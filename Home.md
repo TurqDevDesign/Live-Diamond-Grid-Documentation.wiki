@@ -22,6 +22,8 @@ Each file should be in the appropriate directory so your HTML can communicate wi
 
 > **Note:** *jQuery is by no means necessary, but when you instantiate `LiveDiamondGrid()` it must be after 
 > the DOM has finished loading (excluding images and stylesheets) in order to make sure it has access to 
-> the elements that will be manipulated.*
+> the elements that will be manipulated. You may achieve this by loading your instantiation file in your 
+> site's footer, or by using the `cafe.serve()` function (recommended) built-in to CaféLoungeJS. Instructions 
+> on how to use the `cafe.serve()` function are detailed on the [documentation](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation) page.*
 
 ## License
