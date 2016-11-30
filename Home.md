@@ -26,4 +26,16 @@ Each file should be in the appropriate directory so your HTML can communicate wi
 > site's footer, or by using the `cafe.serve()` function (recommended) built-in to CaféLoungeJS. Instructions 
 > on how to use the `cafe.serve()` function are detailed on the [documentation](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation) page.*
 
+###TL;DR
+If already using a document ready function, load `cafe-lounge.min.js` then `your file/library housing the document ready function`, then `live-diamond-grid.min.js`, and lastly `your LDG instantiation file`.
+
+If using the recommended, built-in `cafe.serve()` function, load your files as follows:
+
+    <head>
+        <script src="path/to/js/cafe-lounge-js/cafe-lounge.min.js"></script>
+        <script src="path/to/js/live-diamond-grid.min.js"></script> 
+        <script src="path/to/js/my-main-js.js"></script>
+    </head>
+
+
 ## License
