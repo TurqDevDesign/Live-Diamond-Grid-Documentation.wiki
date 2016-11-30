@@ -48,6 +48,11 @@ Your usage license is determined via CodeCanyon, based on the license you paid f
 > agreement. Your full license can be found viewed CodeCanyon. 
 
 ### General Terms of License Agreement
-** You May: **
-
-** You May Not **
+**You May:**
+- 
+- 
+-
+**You May Not**
+-
+-
+-
