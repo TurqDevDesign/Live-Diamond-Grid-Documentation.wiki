@@ -18,4 +18,10 @@ For instance, if using jQuery, your HTML head may look like this.
         <script src="path/to/js/my-main-js.js"></script>
     </head>
 
+Each file should be in the appropriate directory so your HTML can communicate with them. 
+
+> **Note:** *jQuery is by no means necessary, but when you instantiate `LiveDiamondGrid()` it must be after 
+> the DOM has finished loading (excluding images and stylesheets) in order to make sure it has access to 
+> the elements that will be manipulated.
+
 ## License
