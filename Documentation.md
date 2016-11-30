@@ -16,6 +16,16 @@ To tell Live Diamond Grid which elements on your page to turn into diamonds, you
         <!-- Your content -->
     </div>
 
+    <div class="diamond" data-diamond-group="group-two">
+        <!-- Your content for the second grid -->
+    </div>
+    <div class="diamond" data-diamond-group="group-two">
+        <!-- Your content for the second grid -->
+    </div>
+    <div class="diamond" data-diamond-group="group-two">
+        <!-- Your content for the second grid -->
+    </div>
+
 You may wrap the elements in a parent if you desire, but it is not necessary. Live Diamond grid will automatically add all elements of a similar group to a common parent. 
 
 > **Note:** If you have elements from the same group dispersed throughout your document,
