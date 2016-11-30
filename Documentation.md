@@ -1,8 +1,13 @@
 Jump To:
-[The HTML]()
-[The CSS]()
-[The Javascript]()
+
+[The HTML](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation#the-html)
+
+[The CSS](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation#the-css)
+
+[The Javascript](https://github.com/TurqDevDesign/Live-Diamond-Grid-Documentation/wiki/Documentation#the-javascript)
+
 [Using cafe.serve()]()
+
 [Javascript Options]()
 
 ## Instantiation
