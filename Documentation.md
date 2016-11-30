@@ -2,6 +2,26 @@
 
 ### The HTML
 
+To tell Live Diamond Grid which elements on your page to turn into diamonds, you simply need to add the `data-diamond-group=""` attribute to the elements. Populate the value with whatever name you want. The name you give the group will be used to pull all elements of the same group and create a diamond grid out of them. You can have multiple elements with multiple different groups to create multiple different grids.
+
+**Example:**
+
+    <div class="diamond" data-diamond-group="diamond-group-name">
+        <!-- Your content -->
+    </div>
+    <div class="diamond" data-diamond-group="diamond-group-name">
+        <!-- Your content -->
+    </div>
+    <div class="diamond" data-diamond-group="diamond-group-name">
+        <!-- Your content -->
+    </div>
+
+You may wrap the elements in a parent if you desire, but it is not necessary. Live Diamond grid will automatically add all elements of a similar group to a common parent. 
+
+> **Note:** If you have elements from the same group dispersed throughout your document,
+> Live Diamond Grid will place the resulting grid at the index of the first element from
+> that group. The non-adjacent elements will be moved from their location, into the the grid.
+
 ### The Javascript
 
 Instantiation of `LiveDiamondGrid()` must be done once the DOM is loaded and ready (Excluding Images and Style Sheets). 
