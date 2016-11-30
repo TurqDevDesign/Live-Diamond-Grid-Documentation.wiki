@@ -70,13 +70,13 @@ It's that simple.
 
 Live Diamond Grid grids can be styled using any normal cascading stylesheet. All classes assigned by Live Diamond Grid are relative to your group name, so they're easy for you to target.
 
-The outer-most container, housing all group diamonds, will have the class:
+The outer-most container, housing all group diamonds, will have the class: \
 `ldg-{group-name}-item-container`
 
-The rectangular container for each individual diamond will have the class:
+The rectangular container for each individual diamond will have the class: \
 `ldg-{group-name}-outer-item`
 
-The actual diamond item will have the class:
+The actual diamond item will have the class: \
 `ldg-{group-name}-item`
 
 And your original element will maintain its original properties. 
