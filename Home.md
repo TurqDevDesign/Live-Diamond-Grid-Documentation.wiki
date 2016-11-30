@@ -48,3 +48,5 @@ Your usage license is determined via CodeCanyon, based on the license you paid f
 **[CodeCanyon Standard License](https://codecanyon.net/licenses/terms/regular)**
 
 **[CodeCanyon Extended License](https://codecanyon.net/licenses/terms/extended)**
+
+By purchasing and subsequently using Live Diamond Grid, you agree to adhere to your purchased license agreement. 
