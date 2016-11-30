@@ -42,3 +42,12 @@ If using the recommended, built-in `cafe.serve()` function, load your files as f
 ## License
 
 Your usage license is determined via CodeCanyon, based on the license you paid for. **[CodeCanyon Licenses](https://codecanyon.net/licenses)**
+
+> Note: The following information is a brief overview of the information presented in the CodeCanyon License. 
+> The following is **NOT** all-inclusive, and should NOT be viewed as the legally binding terms of your license
+> agreement. Your full license can be found viewed CodeCanyon. 
+
+### General Terms of License Agreement
+** You May: **
+
+** You May Not **
