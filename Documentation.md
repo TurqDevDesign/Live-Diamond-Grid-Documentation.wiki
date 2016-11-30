@@ -68,6 +68,24 @@ It's that simple.
 
 ### The CSS
 
+Live Diamond Grid grids can be styled using any normal cascading stylesheet. All classes assigned by Live Diamond Grid are relative to your group name, so they're easy for you to target.
+
+The outer-most container, housing all group diamonds, will have the class:
+`ldg-{group-name}-item-container`
+
+The rectangular container for each individual diamond will have the class:
+`ldg-{group-name}-outer-item`
+
+The actual diamond item will have the class:
+`ldg-{group-name}-item`
+
+And your original element will maintain its original properties. 
+
+> **Note:** If your original content is not visible within your diamonds you may want to
+> try setting your original elements' width and height to 100%, to fill the diamond.
+
+> **Note:** In each of the above, {group-name} will be dynamically replaced with your group name.
+
 ## Options
 
 Live Diamond Grid offers a range of options to customize each and every grid you make. Each option, and its defaults are shown below.
