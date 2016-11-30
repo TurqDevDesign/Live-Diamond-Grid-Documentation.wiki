@@ -62,3 +62,32 @@ It's that simple.
 ### The CSS
 
 ## Options
+
+Live Diamond Grid offers a range of options to customize each and every grid you make. Each option, and its defaults are shown below.
+
+    myDiamondGrid = new LiveDiamondGrid({
+            'abscissa'           : 45,
+            'data-diamond-group' : '',
+            'width'              : 200,
+            'height'             : 0,
+            'condensed'          : true,
+            'first-row-odd'      : false,
+            'gap'                : 5,
+            'log'                : false
+        });
+
+**'abscissa'**
+
+**'data-diamond-group'**
+
+**'width'**
+
+**'height'**
+
+**'condensed'**
+
+**'first-row-odd'**
+
+**'gap'**
+
+**'log'**
