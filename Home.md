@@ -22,6 +22,6 @@ Each file should be in the appropriate directory so your HTML can communicate wi
 
 > **Note:** *jQuery is by no means necessary, but when you instantiate `LiveDiamondGrid()` it must be after 
 > the DOM has finished loading (excluding images and stylesheets) in order to make sure it has access to 
-> the elements that will be manipulated.
+> the elements that will be manipulated.*
 
 ## License
