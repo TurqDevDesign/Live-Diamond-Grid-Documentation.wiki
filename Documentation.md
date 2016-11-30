@@ -88,7 +88,7 @@ Type: `Integer` Unit: `Degrees` Default: `45`
 Type: `String` Default: `''`
 
 > HTML data identifier of group items. This will correspond to the `data-diamond-group` attribute
-> set on your HTML elements.
+> set on your HTML elements. Must be set to run.
 
 **'width'**
 
