@@ -1,5 +1,3 @@
-## FAQ
-
 **Q: How do I use Live Diamond Grid with Wordpress?**
 
 * _A: Live Diamond Grid is **not** currently available as a Wordpress plugin, but it can be used on Wordpress with a little extra work and the right permissions._
@@ -34,8 +32,30 @@
             Morbi ultrices odio quis gravida elementum.
         </div>
 
-* _Lastly, you must call Live Diamond Grid with your desired options and the group name you created_
+* _Lastly, you must call Live Diamond Grid with your desired options and the group name you created. In your `my-init-file.js`, or whatever you decided to name your instantiation file, your code may resemble the following:_
+
+        var diaGridOne;
+        cafe.serve(
+            function(){
+
+                diaGridOne = new LiveDiamondGrid({
+                        'width'              : 150,
+                        'height'             : 100,
+                        'data-diamond-group' : 'test-group-one',
+                        'first-row-odd'      : true
+                    });
+
+            }
+        );
+
+* _Notice that `'data-diamond-group' : 'test-group-one'` matches the group we set in our post/HTML. As well, `diaGridOne` does not have to be defined outside of the `cafe.serve()` document ready function, doing so just allows us access to the returned object's scope if we ever decide to review it later.
+
+Other than that, all of the options are the same as described on the documentation page._
+
+> **Note:** If you have trouble with Wordpress stripping out the `data-diamond-group=""` attribute (it shouldn't be an issue anymore, but who knows), you may reference this article for a work-around: [Allowing Data Attributes in Wordpress Posts](http://mawaha.com/allowing-data-attributes-in-wordpress-posts/). On the same note, if you're a more advanced Wordpress user, I'd recommend seeing if you could find a way to dynamically add your group names in a manner that suits you. We all know that sometimes, especially if you switch back and forth between the text and visual post editor, Wordpress has a bad habit of removing stuff that shouldn't be removed, so it's just best to play it safe if you can.
 
 > **NOTICE:** If you put text inside your diamonds and nothing is showing up, it is because you must set the font size on your diamonds. LDG sets the font size to 0 on the grid parent, in order to counteract some spacing issues. You may set inline styling within your post, add a class to each diamond element, or you may target the `.ldg-{group-name}-corrective` selector (the direct parent of each diamond with {group-name}) in order to modify the font size. It may be useful to set the font size to 1rem (not em), or a specific pixel size.
 
 ***
+
+No more questions for now...
