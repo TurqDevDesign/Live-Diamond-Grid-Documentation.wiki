@@ -20,18 +20,18 @@
 
 * _Next, you must add the `data-diamond-group=""` attribute to each element that you'd like to be part of the grid. The easiest way to do this would be to go into your post, and click the `text` tab to enter the code editing mode. Let's say I had the following in my `text` tab:
 
-    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
 
-    Morbi ultrices odio quis gravida elementum.
+        Morbi ultrices odio quis gravida elementum.
 
 If I wanted to make each block of text into it's own diamond, in the same grid, I must first make sure each is wrapped in a tag. Next I'll add the `data-diamond-group=""` attribute to each element and make sure they're assigned to the same group.
 
-    <p data-diamond-group="test-group-one"> 
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-    </p>
+        <p data-diamond-group="test-group-one"> 
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        </p>
 
-    <div data-diamond-group="test-group-one"> 
-        Morbi ultrices odio quis gravida elementum.
-    </div>
+        <div data-diamond-group="test-group-one"> 
+            Morbi ultrices odio quis gravida elementum.
+        </div>
 
 ***
