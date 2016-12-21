@@ -18,7 +18,7 @@
 > NOTE: The above assumes that you've placed the supplied `js` folder in your theme's main directory
 > and that it contains a file named `my-init-file.js`, which calls Live Diamond Grid.
 
-* _Next, you must add the `data-diamond-group=""` attribute to each element that you'd like to be part of the grid. The easiest way to do this would be to go into your post, and click the `text` tab to enter the code editing mode. Let's say I had the following in my `text` tab:
+* _Next, you must add the `data-diamond-group=""` attribute to each element that you'd like to be part of the grid. The easiest way to do this would be to go into your post, and click the `text` tab to enter the code editing mode. Let's say I had the following in my `text` tab:_
 
         <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
 
