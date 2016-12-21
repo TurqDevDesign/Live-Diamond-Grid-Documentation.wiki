@@ -39,9 +39,7 @@
             function(){
                 diaGridOne = new LiveDiamondGrid({
                     'width'              : 150,
-                    'height'             : 100,
-                    'data-diamond-group' : 'test-group-one',
-                    'first-row-odd'      : true
+                    'data-diamond-group' : 'test-group-one'
                 });
             }
         );
