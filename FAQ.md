@@ -17,7 +17,8 @@
         }
         add_action( 'wp_enqueue_scripts', 'enqueue_ldg_scripts' );
 
-
+> NOTE: The above assumes that you've placed the supplied `js` folder in your theme's main directory
+> and that it contains a file named `my-init-file.js`, which calls Live Diamond Grid.
 
 
 ***
