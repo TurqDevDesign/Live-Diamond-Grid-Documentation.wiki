@@ -6,7 +6,7 @@
 
 * _In order to use Live Diamond Grid in Wordpress you must **A)** be able to enqueue your instantiation script and the two included scripts in your `functions.php` file, and **B)** be able to add the `data-diamond-group=""` attribute to the elements that you'd like to turn into diamonds._
 
-*_To enqueue the scripts you may add the following, or something similar, to your theme's `functions.php` file_
+* _To enqueue the scripts you may add the following, or something similar, to your theme's `functions.php` file_
 
     function enqueue_ldg_scripts(){
 
