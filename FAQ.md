@@ -8,16 +8,14 @@
 
 * _To enqueue the scripts you may add the following, or something similar, to your theme's `functions.php` file_
 
-    function enqueue_ldg_scripts(){
+        function enqueue_ldg_scripts(){
 
-        wp_enqueue_script('cafe-lounge', get_stylesheet_directory_uri() . '/js/cafe-lounge-js-for-ldg/cafe-lounge.min.js');
+          wp_enqueue_script('cafe-lounge', get_stylesheet_directory_uri() . '/js/cafe-lounge-js-for-ldg/cafe-lounge.min.js');
+          wp_enqueue_script('live-diamond-grid', get_stylesheet_directory_uri() . '/js/live-diamond-grid.min.js', array('cafe-lounge'));
+          wp_enqueue_script('ldg-instantiation', get_stylesheet_directory_uri() . '/js/my-init-file.js', array('cafe-lounge', 'live-diamond-grid'));
 
-        wp_enqueue_script('live-diamond-grid', get_stylesheet_directory_uri() . '/js/live-diamond-grid.min.js', array('cafe-lounge'));
-
-        wp_enqueue_script('ldg-instantiation', get_stylesheet_directory_uri() . '/js/my-init-file.js', array('cafe-lounge', 'live-diamond-grid'));
-
-    }
-    add_action( 'wp_enqueue_scripts', 'enqueue_ldg_scripts' );
+        }
+        add_action( 'wp_enqueue_scripts', 'enqueue_ldg_scripts' );
 
 
 
