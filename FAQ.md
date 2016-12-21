@@ -24,7 +24,7 @@
 
         Morbi ultrices odio quis gravida elementum.
 
-If I wanted to make each block of text into it's own diamond, in the same grid, I must first make sure each is wrapped in a tag. Next I'll add the `data-diamond-group=""` attribute to each element and make sure they're assigned to the same group.
+* _If I wanted to make each block of text into it's own diamond, in the same grid, I must first make sure each is wrapped in a tag. Next I'll add the `data-diamond-group=""` attribute to each element and make sure they're assigned to the same group._
 
         <p data-diamond-group="test-group-one"> 
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
