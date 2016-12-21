@@ -8,12 +8,12 @@
 
 * _To enqueue the scripts you may add the following, or something similar, to your theme's `functions.php` file_
 
-     function enqueue_ldg_scripts(){
-       wp_enqueue_script('cafe-lounge', get_stylesheet_directory_uri() . '/js/cafe-lounge-js-for-ldg/cafe-lounge.min.js');
-       wp_enqueue_script('live-diamond-grid', get_stylesheet_directory_uri() . '/js/live-diamond-grid.min.js', array('cafe-lounge'));
-       wp_enqueue_script('ldg-instantiation', get_stylesheet_directory_uri() . '/js/my-init-file.js', array('cafe-lounge', 'live-diamond-grid'));
-     }
-     add_action( 'wp_enqueue_scripts', 'enqueue_ldg_scripts' );
+        function enqueue_ldg_scripts(){
+            wp_enqueue_script('cafe-lounge', get_stylesheet_directory_uri() . '/js/cafe-lounge-js-for-ldg/cafe-lounge.min.js');
+            wp_enqueue_script('live-diamond-grid', get_stylesheet_directory_uri() . '/js/live-diamond-grid.min.js', array('cafe-lounge'));
+            wp_enqueue_script('ldg-instantiation', get_stylesheet_directory_uri() . '/js/my-init-file.js', array('cafe-lounge', 'live-diamond-grid'));
+        }
+        add_action( 'wp_enqueue_scripts', 'enqueue_ldg_scripts' );
 
 > NOTE: The above assumes that you've placed the supplied `js` folder in your theme's main directory
 > and that it contains a file named `my-init-file.js`, which calls Live Diamond Grid.
