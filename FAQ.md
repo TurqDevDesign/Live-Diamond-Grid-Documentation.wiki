@@ -8,17 +8,32 @@
 
 * _To enqueue the scripts you may add the following, or something similar, to your theme's `functions.php` file_
 
-        function enqueue_ldg_scripts(){
+    function enqueue_ldg_scripts(){
 
-          wp_enqueue_script('cafe-lounge', get_stylesheet_directory_uri() . '/js/cafe-lounge-js-for-ldg/cafe-lounge.min.js');
-          wp_enqueue_script('live-diamond-grid', get_stylesheet_directory_uri() . '/js/live-diamond-grid.min.js', array('cafe-lounge'));
-          wp_enqueue_script('ldg-instantiation', get_stylesheet_directory_uri() . '/js/my-init-file.js', array('cafe-lounge', 'live-diamond-grid'));
+      wp_enqueue_script('cafe-lounge', get_stylesheet_directory_uri() . '/js/cafe-lounge-js-for-ldg/cafe-lounge.min.js');
+      wp_enqueue_script('live-diamond-grid', get_stylesheet_directory_uri() . '/js/live-diamond-grid.min.js', array('cafe-lounge'));
+      wp_enqueue_script('ldg-instantiation', get_stylesheet_directory_uri() . '/js/my-init-file.js', array('cafe-lounge', 'live-diamond-grid'));
 
-        }
-        add_action( 'wp_enqueue_scripts', 'enqueue_ldg_scripts' );
+    }
+    add_action( 'wp_enqueue_scripts', 'enqueue_ldg_scripts' );
 
 > NOTE: The above assumes that you've placed the supplied `js` folder in your theme's main directory
 > and that it contains a file named `my-init-file.js`, which calls Live Diamond Grid.
 
+* _Next, you must add the `data-diamond-group=""` attribute to each element that you'd like to be part of the grid. The easiest way to do this would be to go into your post, and click the `text` tab to enter the code editing mode. Let's say I had the following in my `text` tab:
+
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+
+    Morbi ultrices odio quis gravida elementum.
+
+If I wanted to make each block of text into it's own diamond, in the same grid, I must first make sure each is wrapped in a tag. Next I'll add the `data-diamond-group=""` attribute to each element and make sure they're assigned to the same group.
+
+    <p data-diamond-group="test-group-one"> 
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    </p>
+
+    <div data-diamond-group="test-group-one"> 
+        Morbi ultrices odio quis gravida elementum.
+    </div>
 
 ***
