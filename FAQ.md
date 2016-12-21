@@ -34,4 +34,8 @@
             Morbi ultrices odio quis gravida elementum.
         </div>
 
+* _Lastly, you must call Live Diamond Grid with your desired options and the group name you created_
+
+> **NOTICE:** If you put text inside your diamonds and nothing is showing up, it is because you must set the font size on your diamonds. LDG sets the font size to 0 on the grid parent, in order to counteract some spacing issues. You may set inline styling within your post, add a class to each diamond element, or you may target the `.ldg-{group-name}-corrective` selector (the direct parent of each diamond with {group-name}) in order to modify the font size. It may be useful to set the font size to 1rem (not em), or a specific pixel size.
+
 ***
